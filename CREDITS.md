@@ -4,6 +4,7 @@
 |---|---|---|
 | `models/iss*.glb` | NASA, "International Space Station (ISS) (D) (IGOAL)", from [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources) | NASA releases it free and without copyright. Our changes are CC BY 4.0. |
 | `models/tiangong*.glb`, `models/shenzhou*.glb`, `models/tianzhou*.glb` | "tianGong" by w29572227 | CC BY 4.0 |
+| `models/crew-dragon*.glb`, `models/cargo-dragon*.glb`, `models/starliner*.glb`, `models/soyuz*.glb`, `models/progress*.glb`, `models/cygnus*.glb`, `models/htv-x*.glb`, `models/dream-chaser*.glb`, `models/mengzhou*.glb`, `models/qingzhou*.glb`, `models/haolong*.glb` | Space Curiosity | CC BY 4.0 |
 | `icons/` and `previews/` | Space Curiosity | CC BY 4.0. The preview pictures show the models above, so credit those too. |
 
 The full licence text is in [LICENSE](LICENSE), or at https://creativecommons.org/licenses/by/4.0/.
