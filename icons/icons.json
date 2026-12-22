@@ -1,0 +1,174 @@
+[
+ {
+  "file": "ace.svg",
+  "name": "ACE"
+ },
+ {
+  "file": "bepicolombo.svg",
+  "name": "BepiColombo"
+ },
+ {
+  "file": "biosentinel.svg",
+  "name": "BioSentinel"
+ },
+ {
+  "file": "capstone.svg",
+  "name": "CAPSTONE"
+ },
+ {
+  "file": "carruthers.svg",
+  "name": "Carruthers Geocorona Observatory"
+ },
+ {
+  "file": "chandra.svg",
+  "name": "Chandra X-ray Observatory"
+ },
+ {
+  "file": "chandrayaan-orbiter.svg",
+  "name": "Chandrayaan-2 orbiter"
+ },
+ {
+  "file": "chandrayaan-lander.svg",
+  "name": "Chandrayaan-3 lander"
+ },
+ {
+  "file": "mars-rover.svg",
+  "name": "Curiosity and Perseverance"
+ },
+ {
+  "file": "danuri.svg",
+  "name": "Danuri"
+ },
+ {
+  "file": "dscovr.svg",
+  "name": "DSCOVR"
+ },
+ {
+  "file": "escapade.svg",
+  "name": "ESCAPADE"
+ },
+ {
+  "file": "europa-clipper.svg",
+  "name": "Europa Clipper"
+ },
+ {
+  "file": "trace-gas-orbiter.svg",
+  "name": "ExoMars Trace Gas Orbiter"
+ },
+ {
+  "file": "gaia.svg",
+  "name": "Gaia"
+ },
+ {
+  "file": "hayabusa2.svg",
+  "name": "Hayabusa2"
+ },
+ {
+  "file": "hope.svg",
+  "name": "Hope (Emirates Mars Mission)"
+ },
+ {
+  "file": "hubble.svg",
+  "name": "Hubble Space Telescope"
+ },
+ {
+  "file": "imap.svg",
+  "name": "IMAP"
+ },
+ {
+  "file": "jwst.svg",
+  "name": "James Webb Space Telescope"
+ },
+ {
+  "file": "juno.svg",
+  "name": "Juno"
+ },
+ {
+  "file": "lucy.svg",
+  "name": "Lucy"
+ },
+ {
+  "file": "lro.svg",
+  "name": "Lunar Reconnaissance Orbiter"
+ },
+ {
+  "file": "mars-express.svg",
+  "name": "Mars Express"
+ },
+ {
+  "file": "mars-odyssey.svg",
+  "name": "Mars Odyssey"
+ },
+ {
+  "file": "mro.svg",
+  "name": "Mars Reconnaissance Orbiter"
+ },
+ {
+  "file": "maven.svg",
+  "name": "MAVEN"
+ },
+ {
+  "file": "mms.svg",
+  "name": "MMS"
+ },
+ {
+  "file": "mmx.svg",
+  "name": "MMX"
+ },
+ {
+  "file": "new-horizons.svg",
+  "name": "New Horizons"
+ },
+ {
+  "file": "orion.svg",
+  "name": "Orion (Artemis)"
+ },
+ {
+  "file": "osiris-apex.svg",
+  "name": "OSIRIS-APEX (formerly OSIRIS-REx)"
+ },
+ {
+  "file": "parker.svg",
+  "name": "Parker Solar Probe"
+ },
+ {
+  "file": "psyche.svg",
+  "name": "Psyche"
+ },
+ {
+  "file": "roman.svg",
+  "name": "Roman Space Telescope"
+ },
+ {
+  "file": "soho.svg",
+  "name": "SOHO"
+ },
+ {
+  "file": "stereo.svg",
+  "name": "STEREO"
+ },
+ {
+  "file": "swfo-l1.svg",
+  "name": "SWFO-L1"
+ },
+ {
+  "file": "tess.svg",
+  "name": "TESS"
+ },
+ {
+  "file": "themis.svg",
+  "name": "THEMIS"
+ },
+ {
+  "file": "voyager.svg",
+  "name": "Voyager 1 and 2"
+ },
+ {
+  "file": "wind.svg",
+  "name": "Wind"
+ },
+ {
+  "file": "xmm-newton.svg",
+  "name": "XMM-Newton"
+ }
+]
