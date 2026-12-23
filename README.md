@@ -10,7 +10,7 @@ Free 3D models of spacecraft, ready for websites, apps and games. Made for [spac
 |---|---|---|
 | [Space stations](#space-stations) | The ISS and Tiangong, plus Shenzhou and Tianzhou | [models](models) |
 | [Visiting spacecraft](#visiting-spacecraft) | 11 crew and cargo ships | [models](models) |
-| [Deep-space spacecraft](#deep-space-spacecraft) | 24 missions, from Voyager to Webb, made from NASA's files | [models/deep-space](models/deep-space) |
+| [Deep-space spacecraft](#deep-space-spacecraft) | 27 missions, from Voyager to Webb: 25 from NASA's files and 2 of our own | [models/deep-space](models/deep-space) |
 | [General stand-ins](#general-stand-ins) | 6 generic spacecraft for missions with no public model | [models/deep-space](models/deep-space) |
 | [Icons](#spacecraft-icons) | 43 matching SVG drawings in two styles | [icons](icons) |
 
@@ -42,8 +42,8 @@ Free to use, including commercially, under [CC BY 4.0](LICENSE), as long as you 
 |---|---|
 | ISS | `ISS model: NASA, modified by Space Curiosity (spacecuriosity.com)` |
 | Tiangong, Shenzhou, Tianzhou | `"tianGong" by w29572227, CC BY 4.0, modified by Tiangong Explorer and Space Curiosity (spacecuriosity.com)` |
-| Visiting spacecraft and general stand-ins | `Spacecraft model by Space Curiosity (spacecuriosity.com), CC BY 4.0` |
-| Deep-space spacecraft | `Spacecraft model: NASA, modified by Space Curiosity (spacecuriosity.com)` |
+| Visiting spacecraft, Psyche, Lucy and general stand-ins | `Spacecraft model by Space Curiosity (spacecuriosity.com), CC BY 4.0` |
+| Other deep-space spacecraft | `Spacecraft model: NASA, modified by Space Curiosity (spacecuriosity.com)` |
 | Icons | `Spacecraft icons by Space Curiosity (spacecuriosity.com), CC BY 4.0` |
 
 NASA's original models are free of copyright. Every source and change is in [CREDITS.md](CREDITS.md).
@@ -86,7 +86,9 @@ The docking port is at the origin, and the spacecraft extends along +X. Units ar
 
 ## Deep-space spacecraft
 
-Pictured at the top. Real missions, made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Orion is NASA's capsule with a simplified service module by Space Curiosity.
+Pictured at the top. Real missions, all but two made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Orion is NASA's capsule with a simplified service module by Space Curiosity.
+
+Psyche and Lucy (marked *) are simplified models built by Space Curiosity from NASA's published dimensions and pictures. Their small details are approximate.
 
 | Spacecraft | Standard file | Small web file | Triangles |
 |---|---|---|---|
@@ -94,10 +96,12 @@ Pictured at the top. Real missions, made from NASA's own public 3D files. We red
 | Chandra X-ray Observatory | [chandra.glb](models/deep-space/chandra.glb) (1.2 MB) | [chandra.web.glb](models/deep-space/chandra.web.glb) (347 KB) | 30,100 |
 | Curiosity | [curiosity.glb](models/deep-space/curiosity.glb) (3.0 MB) | [curiosity.web.glb](models/deep-space/curiosity.web.glb) (1.0 MB) | 48,500 |
 | DSCOVR | [dscovr.glb](models/deep-space/dscovr.glb) (463 KB) | [dscovr.web.glb](models/deep-space/dscovr.web.glb) (129 KB) | 8,800 |
+| Europa Clipper | [europa-clipper.glb](models/deep-space/europa-clipper.glb) (14.4 MB) | [europa-clipper.web.glb](models/deep-space/europa-clipper.web.glb) (1.7 MB) | 62,200 |
 | Hubble Space Telescope | [hubble.glb](models/deep-space/hubble.glb) (537 KB) | [hubble.web.glb](models/deep-space/hubble.web.glb) (206 KB) | 7,700 |
 | Juno | [juno.glb](models/deep-space/juno.glb) (2.7 MB) | [juno.web.glb](models/deep-space/juno.web.glb) (812 KB) | 17,100 |
 | James Webb Space Telescope | [jwst.glb](models/deep-space/jwst.glb) (5.6 MB) | [jwst.web.glb](models/deep-space/jwst.web.glb) (1.2 MB) | 99,200 |
 | Lunar Reconnaissance Orbiter | [lro.glb](models/deep-space/lro.glb) (4.2 MB) | [lro.web.glb](models/deep-space/lro.web.glb) (930 KB) | 76,300 |
+| Lucy * | [lucy.glb](models/deep-space/lucy.glb) (969 KB) | [lucy.web.glb](models/deep-space/lucy.web.glb) (198 KB) | 15,300 |
 | MAVEN | [maven.glb](models/deep-space/maven.glb) (2.6 MB) | [maven.web.glb](models/deep-space/maven.web.glb) (808 KB) | 44,900 |
 | Mars Odyssey | [mars-odyssey.glb](models/deep-space/mars-odyssey.glb) (1.1 MB) | [mars-odyssey.web.glb](models/deep-space/mars-odyssey.web.glb) (415 KB) | 8,600 |
 | MMS | [mms.glb](models/deep-space/mms.glb) (7.2 MB) | [mms.web.glb](models/deep-space/mms.web.glb) (1.5 MB) | 132,400 |
@@ -107,6 +111,7 @@ Pictured at the top. Real missions, made from NASA's own public 3D files. We red
 | OSIRIS-APEX (formerly OSIRIS-REx) | [osiris-apex.glb](models/deep-space/osiris-apex.glb) (6.0 MB) | [osiris-apex.web.glb](models/deep-space/osiris-apex.web.glb) (1.3 MB) | 176,500 |
 | Parker Solar Probe | [parker.glb](models/deep-space/parker.glb) (1.4 MB) | [parker.web.glb](models/deep-space/parker.web.glb) (483 KB) | 39,300 |
 | Perseverance | [perseverance.glb](models/deep-space/perseverance.glb) (9.2 MB) | [perseverance.web.glb](models/deep-space/perseverance.web.glb) (1.2 MB) | 156,800 |
+| Psyche * | [psyche.glb](models/deep-space/psyche.glb) (865 KB) | [psyche.web.glb](models/deep-space/psyche.web.glb) (166 KB) | 9,700 |
 | Roman Space Telescope | [roman.glb](models/deep-space/roman.glb) (1.8 MB) | [roman.web.glb](models/deep-space/roman.web.glb) (430 KB) | 37,700 |
 | SOHO | [soho.glb](models/deep-space/soho.glb) (1.6 MB) | [soho.web.glb](models/deep-space/soho.web.glb) (363 KB) | 26,500 |
 | STEREO | [stereo.glb](models/deep-space/stereo.glb) (1.9 MB) | [stereo.web.glb](models/deep-space/stereo.web.glb) (380 KB) | 41,200 |
@@ -115,7 +120,7 @@ Pictured at the top. Real missions, made from NASA's own public 3D files. We red
 | Voyager 1 and 2 | [voyager.glb](models/deep-space/voyager.glb) (922 KB) | [voyager.web.glb](models/deep-space/voyager.web.glb) (368 KB) | 20,400 |
 | Wind | [wind.glb](models/deep-space/wind.glb) (1.2 MB) | [wind.web.glb](models/deep-space/wind.web.glb) (253 KB) | 25,800 |
 
-Sizes follow NASA's files, whose units differ, so scale each model to fit your scene.
+Psyche and Lucy are in metres. The others follow NASA's files, whose units differ, so scale each model to fit your scene.
 
 ## General stand-ins
 

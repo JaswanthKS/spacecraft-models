@@ -5,8 +5,8 @@
 | `models/iss*.glb` | NASA, "International Space Station (ISS) (D) (IGOAL)", from [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources) | NASA releases it free and without copyright. Our changes are CC BY 4.0. |
 | `models/tiangong*.glb`, `models/shenzhou*.glb`, `models/tianzhou*.glb` | "tianGong" by w29572227 | CC BY 4.0 |
 | `models/crew-dragon*.glb`, `models/cargo-dragon*.glb`, `models/starliner*.glb`, `models/soyuz*.glb`, `models/progress*.glb`, `models/cygnus*.glb`, `models/htv-x*.glb`, `models/dream-chaser*.glb`, `models/mengzhou*.glb`, `models/qingzhou*.glb`, `models/haolong*.glb` | Space Curiosity | CC BY 4.0 |
-| `models/deep-space/*.glb`, except the stand-ins | NASA, from [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources). Orion's service module is by Space Curiosity. | NASA releases its files free and without copyright. Our changes are CC BY 4.0. |
-| `models/deep-space/standin-*.glb` | Space Curiosity | CC BY 4.0 |
+| `models/deep-space/*.glb`, except Psyche, Lucy and the stand-ins | NASA, from [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources). Europa Clipper is from NASA's [Europa Clipper downloads](https://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/europa-clipper-downloadable-3d-model/). Orion's service module is by Space Curiosity. | NASA releases its files free and without copyright. Our changes are CC BY 4.0. |
+| `models/deep-space/psyche*.glb`, `models/deep-space/lucy*.glb`, `models/deep-space/standin-*.glb` | Space Curiosity | CC BY 4.0 |
 | `icons/` and `previews/` | Space Curiosity | CC BY 4.0. The preview pictures show the models above, so credit those too. |
 
 The full licence text is in [LICENSE](LICENSE), or at https://creativecommons.org/licenses/by/4.0/.
@@ -35,6 +35,7 @@ What Space Curiosity changed: simplified the heavier meshes, reduced the texture
 | `ace` | Advanced Composition Explorer |
 | `curiosity` | Curiosity Rover (MSL) (Clean) |
 | `dscovr` | Deep Space Climate Observatory (DSCOVR) (Triana) |
+| `europa-clipper` | Europa Clipper Downloadable 3D Model |
 | `hubble` | Hubble Space Telescope (A) |
 | `juno` | Juno (A) |
 | `jwst` | James Webb Space Telescope (B) |
@@ -55,5 +56,7 @@ What Space Curiosity changed: simplified the heavier meshes, reduced the texture
 | `themis` | Time History of Events and Macroscale Interactions During Substorms (THEMIS) |
 | `voyager` | Voyager Probe (B) |
 | `wind` | Wind |
+
+Psyche and Lucy are Space Curiosity's own simplified models, not NASA files. We built them from NASA's published dimensions and pictures.
 
 NASA has not endorsed this work. Follow NASA's [media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
