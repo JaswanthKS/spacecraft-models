@@ -5,6 +5,8 @@
 | `models/iss*.glb` | NASA, "International Space Station (ISS) (D) (IGOAL)", from [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources) | NASA releases it free and without copyright. Our changes are CC BY 4.0. |
 | `models/tiangong*.glb`, `models/shenzhou*.glb`, `models/tianzhou*.glb` | "tianGong" by w29572227 | CC BY 4.0 |
 | `models/crew-dragon*.glb`, `models/cargo-dragon*.glb`, `models/starliner*.glb`, `models/soyuz*.glb`, `models/progress*.glb`, `models/cygnus*.glb`, `models/htv-x*.glb`, `models/dream-chaser*.glb`, `models/mengzhou*.glb`, `models/qingzhou*.glb`, `models/haolong*.glb` | Space Curiosity | CC BY 4.0 |
+| `models/deep-space/*.glb`, except the stand-ins | NASA, from [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources). Orion's service module is by Space Curiosity. | NASA releases its files free and without copyright. Our changes are CC BY 4.0. |
+| `models/deep-space/standin-*.glb` | Space Curiosity | CC BY 4.0 |
 | `icons/` and `previews/` | Space Curiosity | CC BY 4.0. The preview pictures show the models above, so credit those too. |
 
 The full licence text is in [LICENSE](LICENSE), or at https://creativecommons.org/licenses/by/4.0/.
@@ -22,3 +24,36 @@ This work is based on ["tianGong"](https://sketchfab.com/3d-models/tiangong-aca2
 What Space Curiosity changed: simplified the mesh, rebuilt the normals and texture coordinates, made new surface textures, and split the station and the two spacecraft into separate files.
 
 If you use these three models, you must credit w29572227.
+
+## Deep-space spacecraft
+
+What Space Curiosity changed: simplified the heavier meshes, reduced the textures, replaced flat colours with metal, foil and solar-cell finishes, and removed helper objects.
+
+| File | NASA's name for it |
+|---|---|
+| `chandra` | Chandra X-ray Observatory |
+| `ace` | Advanced Composition Explorer |
+| `curiosity` | Curiosity Rover (MSL) (Clean) |
+| `dscovr` | Deep Space Climate Observatory (DSCOVR) (Triana) |
+| `hubble` | Hubble Space Telescope (A) |
+| `juno` | Juno (A) |
+| `jwst` | James Webb Space Telescope (B) |
+| `lro` | Lunar Reconnaissance Orbiter (A) |
+| `maven` | Mars Atmosphere and Volatile EvolutioN (MAVEN) (B) |
+| `mars-odyssey` | Mars Odyssey |
+| `mms` | Magnetospheric Multiscale (MMS) (B) |
+| `mro` | Mars Reconnaissance Orbiter (MRO) (C) |
+| `new-horizons` | New Horizons (3D Printing) |
+| `orion` | Orion Capsule (3D Printing) |
+| `osiris-apex` | OSIRIS-REx |
+| `parker` | Parker Solar Probe |
+| `perseverance` | Mars 2020 Perseverance Rover |
+| `roman` | Nancy Grace Roman Space Telescope (B) |
+| `soho` | Solar and Heliospheric Observatory |
+| `stereo` | Solar TErrestrial RElations Observatory (STEREO) |
+| `tess` | Transiting Exoplanet Survey Satellite (TESS) (A) |
+| `themis` | Time History of Events and Macroscale Interactions During Substorms (THEMIS) |
+| `voyager` | Voyager Probe (B) |
+| `wind` | Wind |
+
+NASA has not endorsed this work. Follow NASA's [media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
