@@ -10,7 +10,8 @@ Free 3D models of spacecraft, ready for websites, apps and games. Made for [spac
 |---|---|---|
 | [Space stations](#space-stations) | The ISS and Tiangong, plus Shenzhou and Tianzhou | [models](models) |
 | [Visiting spacecraft](#visiting-spacecraft) | 11 crew and cargo ships | [models](models) |
-| [Deep-space spacecraft](#deep-space-spacecraft) | 27 missions, from Voyager to Webb: 25 from NASA's files and 2 of our own | [models/deep-space](models/deep-space) |
+| [Deep-space spacecraft](#deep-space-spacecraft) | 25 missions, from Voyager to Webb, made from NASA's files | [models/deep-space](models/deep-space) |
+| [Our own deep-space spacecraft](#our-own-deep-space-spacecraft) | 14 more missions, built by us from published sizes and pictures | [models/deep-space](models/deep-space) |
 | [General stand-ins](#general-stand-ins) | 6 generic spacecraft for missions with no public model | [models/deep-space](models/deep-space) |
 | [Icons](#spacecraft-icons) | 43 matching SVG drawings in two styles | [icons](icons) |
 
@@ -42,8 +43,8 @@ Free to use, including commercially, under [CC BY 4.0](LICENSE), as long as you 
 |---|---|
 | ISS | `ISS model: NASA, modified by Space Curiosity (spacecuriosity.com)` |
 | Tiangong, Shenzhou, Tianzhou | `"tianGong" by w29572227, CC BY 4.0, modified by Tiangong Explorer and Space Curiosity (spacecuriosity.com)` |
-| Visiting spacecraft, Psyche, Lucy and general stand-ins | `Spacecraft model by Space Curiosity (spacecuriosity.com), CC BY 4.0` |
-| Other deep-space spacecraft | `Spacecraft model: NASA, modified by Space Curiosity (spacecuriosity.com)` |
+| Visiting spacecraft, our own deep-space spacecraft and general stand-ins | `Spacecraft model by Space Curiosity (spacecuriosity.com), CC BY 4.0` |
+| Deep-space spacecraft from NASA's files | `Spacecraft model: NASA, modified by Space Curiosity (spacecuriosity.com)` |
 | Icons | `Spacecraft icons by Space Curiosity (spacecuriosity.com), CC BY 4.0` |
 
 NASA's original models are free of copyright. Every source and change is in [CREDITS.md](CREDITS.md).
@@ -86,9 +87,7 @@ The docking port is at the origin, and the spacecraft extends along +X. Units ar
 
 ## Deep-space spacecraft
 
-Pictured at the top. Real missions, all but two made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Orion is NASA's capsule with a simplified service module by Space Curiosity.
-
-Psyche and Lucy (marked *) are simplified models built by Space Curiosity from NASA's published dimensions and pictures. Their small details are approximate.
+Pictured at the top. Real missions, made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Orion is NASA's capsule with a simplified service module by Space Curiosity.
 
 | Spacecraft | Standard file | Small web file | Triangles |
 |---|---|---|---|
@@ -101,7 +100,6 @@ Psyche and Lucy (marked *) are simplified models built by Space Curiosity from N
 | Juno | [juno.glb](models/deep-space/juno.glb) (2.7 MB) | [juno.web.glb](models/deep-space/juno.web.glb) (812 KB) | 17,100 |
 | James Webb Space Telescope | [jwst.glb](models/deep-space/jwst.glb) (5.6 MB) | [jwst.web.glb](models/deep-space/jwst.web.glb) (1.2 MB) | 99,200 |
 | Lunar Reconnaissance Orbiter | [lro.glb](models/deep-space/lro.glb) (4.2 MB) | [lro.web.glb](models/deep-space/lro.web.glb) (930 KB) | 76,300 |
-| Lucy * | [lucy.glb](models/deep-space/lucy.glb) (969 KB) | [lucy.web.glb](models/deep-space/lucy.web.glb) (198 KB) | 15,300 |
 | MAVEN | [maven.glb](models/deep-space/maven.glb) (2.6 MB) | [maven.web.glb](models/deep-space/maven.web.glb) (808 KB) | 44,900 |
 | Mars Odyssey | [mars-odyssey.glb](models/deep-space/mars-odyssey.glb) (1.1 MB) | [mars-odyssey.web.glb](models/deep-space/mars-odyssey.web.glb) (415 KB) | 8,600 |
 | MMS | [mms.glb](models/deep-space/mms.glb) (7.2 MB) | [mms.web.glb](models/deep-space/mms.web.glb) (1.5 MB) | 132,400 |
@@ -111,7 +109,6 @@ Psyche and Lucy (marked *) are simplified models built by Space Curiosity from N
 | OSIRIS-APEX (formerly OSIRIS-REx) | [osiris-apex.glb](models/deep-space/osiris-apex.glb) (6.0 MB) | [osiris-apex.web.glb](models/deep-space/osiris-apex.web.glb) (1.3 MB) | 176,500 |
 | Parker Solar Probe | [parker.glb](models/deep-space/parker.glb) (1.4 MB) | [parker.web.glb](models/deep-space/parker.web.glb) (483 KB) | 39,300 |
 | Perseverance | [perseverance.glb](models/deep-space/perseverance.glb) (9.2 MB) | [perseverance.web.glb](models/deep-space/perseverance.web.glb) (1.2 MB) | 156,800 |
-| Psyche * | [psyche.glb](models/deep-space/psyche.glb) (865 KB) | [psyche.web.glb](models/deep-space/psyche.web.glb) (166 KB) | 9,700 |
 | Roman Space Telescope | [roman.glb](models/deep-space/roman.glb) (1.8 MB) | [roman.web.glb](models/deep-space/roman.web.glb) (430 KB) | 37,700 |
 | SOHO | [soho.glb](models/deep-space/soho.glb) (1.6 MB) | [soho.web.glb](models/deep-space/soho.web.glb) (363 KB) | 26,500 |
 | STEREO | [stereo.glb](models/deep-space/stereo.glb) (1.9 MB) | [stereo.web.glb](models/deep-space/stereo.web.glb) (380 KB) | 41,200 |
@@ -120,7 +117,30 @@ Psyche and Lucy (marked *) are simplified models built by Space Curiosity from N
 | Voyager 1 and 2 | [voyager.glb](models/deep-space/voyager.glb) (922 KB) | [voyager.web.glb](models/deep-space/voyager.web.glb) (368 KB) | 20,400 |
 | Wind | [wind.glb](models/deep-space/wind.glb) (1.2 MB) | [wind.web.glb](models/deep-space/wind.web.glb) (253 KB) | 25,800 |
 
-Psyche and Lucy are in metres. The others follow NASA's files, whose units differ, so scale each model to fit your scene.
+Sizes follow NASA's files, whose units differ, so scale each model to fit your scene.
+
+## Our own deep-space spacecraft
+
+Also pictured at the top. Simplified models of real missions, built by Space Curiosity from published sizes and space agency pictures. Small details and hidden sides are approximate. For CAPSTONE, Danuri, SWFO-L1, MMX and most of Carruthers, the proportions were judged from pictures. Units are metres.
+
+| Spacecraft | Standard file | Small web file | Triangles |
+|---|---|---|---|
+| BioSentinel | [biosentinel.glb](models/deep-space/biosentinel.glb) (757 KB) | [biosentinel.web.glb](models/deep-space/biosentinel.web.glb) (113 KB) | 6,000 |
+| CAPSTONE | [capstone.glb](models/deep-space/capstone.glb) (601 KB) | [capstone.web.glb](models/deep-space/capstone.web.glb) (93 KB) | 1,500 |
+| Carruthers Geocorona Observatory | [carruthers.glb](models/deep-space/carruthers.glb) (620 KB) | [carruthers.web.glb](models/deep-space/carruthers.web.glb) (101 KB) | 2,100 |
+| Chandrayaan-2 orbiter | [chandrayaan-2.glb](models/deep-space/chandrayaan-2.glb) (912 KB) | [chandrayaan-2.web.glb](models/deep-space/chandrayaan-2.web.glb) (184 KB) | 15,400 |
+| Chandrayaan-3 lander | [chandrayaan-3.glb](models/deep-space/chandrayaan-3.glb) (970 KB) | [chandrayaan-3.web.glb](models/deep-space/chandrayaan-3.web.glb) (207 KB) | 16,900 |
+| Danuri | [danuri.glb](models/deep-space/danuri.glb) (867 KB) | [danuri.web.glb](models/deep-space/danuri.web.glb) (178 KB) | 13,500 |
+| ESCAPADE | [escapade.glb](models/deep-space/escapade.glb) (807 KB) | [escapade.web.glb](models/deep-space/escapade.web.glb) (154 KB) | 11,000 |
+| Hayabusa2 | [hayabusa2.glb](models/deep-space/hayabusa2.glb) (918 KB) | [hayabusa2.web.glb](models/deep-space/hayabusa2.web.glb) (183 KB) | 14,500 |
+| Hope (Emirates Mars Mission) | [hope.glb](models/deep-space/hope.glb) (898 KB) | [hope.web.glb](models/deep-space/hope.web.glb) (178 KB) | 15,200 |
+| IMAP | [imap.glb](models/deep-space/imap.glb) (680 KB) | [imap.web.glb](models/deep-space/imap.web.glb) (120 KB) | 5,200 |
+| Lucy | [lucy.glb](models/deep-space/lucy.glb) (969 KB) | [lucy.web.glb](models/deep-space/lucy.web.glb) (198 KB) | 15,300 |
+| MMX | [mmx.glb](models/deep-space/mmx.glb) (1.2 MB) | [mmx.web.glb](models/deep-space/mmx.web.glb) (281 KB) | 26,800 |
+| Psyche | [psyche.glb](models/deep-space/psyche.glb) (865 KB) | [psyche.web.glb](models/deep-space/psyche.web.glb) (166 KB) | 9,700 |
+| SWFO-L1 (now SOLAR-1) | [swfo-l1.glb](models/deep-space/swfo-l1.glb) (937 KB) | [swfo-l1.web.glb](models/deep-space/swfo-l1.web.glb) (206 KB) | 15,100 |
+
+The Chandrayaan-3 lander is shown landed, with its ramp down.
 
 ## General stand-ins
 
