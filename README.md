@@ -1,11 +1,57 @@
 # Spacecraft models
 
-Free 3D models of the International Space Station and China's Tiangong station and the spacecraft that visit them, 24 deep-space missions, and 43 spacecraft icons. Made for [spacecuriosity.com](https://www.spacecuriosity.com/).
+Free 3D models of spacecraft, ready for websites, apps and games. Made for [spacecuriosity.com](https://www.spacecuriosity.com/), where you can see them [in the Deep Space Network tracker](https://www.spacecuriosity.com/deep-space-network/).
+
+![Deep-space spacecraft](previews/deep-space.jpg)
+
+## What's here
+
+| Group | What you get | Folder |
+|---|---|---|
+| [Space stations](#space-stations) | The ISS and Tiangong, plus Shenzhou and Tianzhou | [models](models) |
+| [Visiting spacecraft](#visiting-spacecraft) | 11 crew and cargo ships | [models](models) |
+| [Deep-space spacecraft](#deep-space-spacecraft) | 24 missions, from Voyager to Webb, made from NASA's files | [models/deep-space](models/deep-space) |
+| [General stand-ins](#general-stand-ins) | 6 generic spacecraft for missions with no public model | [models/deep-space](models/deep-space) |
+| [Icons](#spacecraft-icons) | 43 matching SVG drawings in two styles | [icons](icons) |
+
+## Which file to use
+
+Every model comes in two versions:
+
+- **Standard** (`name.glb`): plain glTF 2.0 with no extensions. Use it in Blender, 3D apps and game engines.
+- **Web** (`name.web.glb`): much smaller, compressed with Meshopt and WebP. The viewer needs a Meshopt decoder.
+
+To download one, open its link in the tables below and choose **Download raw file**.
+
+**In three.js:**
+
+```js
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const { scene: spacecraft } = await loader.loadAsync('voyager.web.glb');
+scene.add(spacecraft); // your own three.js scene
+```
+
+## Credit
+
+Free to use, including commercially, under [CC BY 4.0](LICENSE), as long as you give credit. Copy the line for what you use:
+
+| Model | Credit line |
+|---|---|
+| ISS | `ISS model: NASA, modified by Space Curiosity (spacecuriosity.com)` |
+| Tiangong, Shenzhou, Tianzhou | `"tianGong" by w29572227, CC BY 4.0, modified by Tiangong Explorer and Space Curiosity (spacecuriosity.com)` |
+| Visiting spacecraft and general stand-ins | `Spacecraft model by Space Curiosity (spacecuriosity.com), CC BY 4.0` |
+| Deep-space spacecraft | `Spacecraft model: NASA, modified by Space Curiosity (spacecuriosity.com)` |
+| Icons | `Spacecraft icons by Space Curiosity (spacecuriosity.com), CC BY 4.0` |
+
+NASA's original models are free of copyright. Every source and change is in [CREDITS.md](CREDITS.md).
+
+## Space stations
 
 ![International Space Station](previews/iss.jpg)
 ![Tiangong space station](previews/tiangong.jpg)
-
-## 3D models
 
 | Model | Standard file | Small web file | Triangles |
 |---|---|---|---|
@@ -14,20 +60,7 @@ Free 3D models of the International Space Station and China's Tiangong station a
 | Shenzhou | [shenzhou.glb](models/shenzhou.glb) (1.0 MB) | [shenzhou.web.glb](models/shenzhou.web.glb) (0.4 MB) | 14,000 |
 | Tianzhou | [tianzhou.glb](models/tianzhou.glb) (0.7 MB) | [tianzhou.web.glb](models/tianzhou.web.glb) (0.3 MB) | 11,000 |
 
-- **Standard files** are plain glTF 2.0 with no extensions. Use them in 3D apps and game engines.
-- **Web files** are compressed with Meshopt and WebP. The viewer needs a Meshopt decoder.
-- Units are metres in every station and visiting-spacecraft file. For the stations, +X is forward, +Y points away from Earth and +Z is starboard.
-
-### Use one in three.js
-
-```js
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
-
-const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-const { scene: station } = await loader.loadAsync('iss.web.glb');
-scene.add(station); // your own three.js scene
-```
+Units are metres. +X is forward, +Y points away from Earth and +Z is starboard. The ISS has no visiting spacecraft docked.
 
 ## Visiting spacecraft
 
@@ -49,13 +82,11 @@ Current and planned spacecraft for the two stations. These are simplified models
 | Qingzhou | Tiangong | [qingzhou.glb](models/qingzhou.glb) (786 KB) | [qingzhou.web.glb](models/qingzhou.web.glb) (210 KB) |
 | Haolong | Tiangong | [haolong.glb](models/haolong.glb) (890 KB) | [haolong.web.glb](models/haolong.web.glb) (194 KB) |
 
-The docking port is at the origin, and the spacecraft extends along +X.
+The docking port is at the origin, and the spacecraft extends along +X. Units are metres.
 
 ## Deep-space spacecraft
 
-![Deep-space spacecraft](previews/deep-space.jpg)
-
-Real missions, made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Orion is NASA's capsule with a simplified service module by Space Curiosity.
+Pictured at the top. Real missions, made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Orion is NASA's capsule with a simplified service module by Space Curiosity.
 
 | Spacecraft | Standard file | Small web file | Triangles |
 |---|---|---|---|
@@ -86,7 +117,7 @@ Real missions, made from NASA's own public 3D files. We reduced their size and s
 
 Sizes follow NASA's files, whose units differ, so scale each model to fit your scene.
 
-### General stand-ins
+## General stand-ins
 
 Generic spacecraft by Space Curiosity, for missions that have no public model. They are not any real spacecraft, so label them if you use them that way. Units are metres.
 
@@ -112,20 +143,6 @@ Each icon is an SVG on a 100 x 100 grid, in two styles:
 
 ## Accuracy
 
-These are for websites, teaching and art, not engineering. The models are simplified, and the icons are not to scale. The ISS has no visiting spacecraft docked.
-
-## Licence and credit
-
-Free to use, including commercially, under [CC BY 4.0](LICENSE), with credit. NASA's original ISS model is free of copyright. See [CREDITS.md](CREDITS.md) for every source.
-
-**ISS:** `ISS model: NASA, modified by Space Curiosity (spacecuriosity.com)`
-
-**Tiangong, Shenzhou or Tianzhou:** `"tianGong" by w29572227, CC BY 4.0, modified by Tiangong Explorer and Space Curiosity (spacecuriosity.com)`
-
-**Other visiting spacecraft:** `Spacecraft model by Space Curiosity (spacecuriosity.com), CC BY 4.0`
-
-**Deep-space spacecraft:** `Spacecraft model: NASA, modified by Space Curiosity (spacecuriosity.com)`
-
-**Icons:** `Spacecraft icons by Space Curiosity (spacecuriosity.com), CC BY 4.0`
+These are for websites, teaching and art, not engineering. The models are simplified, and the icons are not to scale.
 
 Not affiliated with or endorsed by NASA, CMSA or any other space agency or spacecraft maker. Spacecraft names belong to their owners.
