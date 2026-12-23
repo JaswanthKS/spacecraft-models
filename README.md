@@ -1,6 +1,6 @@
 # Spacecraft models
 
-Free 3D models of the International Space Station and China's Tiangong station and the spacecraft that visit them, plus 43 matching spacecraft icons. Made for [spacecuriosity.com](https://www.spacecuriosity.com/).
+Free 3D models of the International Space Station and China's Tiangong station and the spacecraft that visit them, 24 deep-space missions, and 43 spacecraft icons. Made for [spacecuriosity.com](https://www.spacecuriosity.com/).
 
 ![International Space Station](previews/iss.jpg)
 ![Tiangong space station](previews/tiangong.jpg)
@@ -16,7 +16,7 @@ Free 3D models of the International Space Station and China's Tiangong station a
 
 - **Standard files** are plain glTF 2.0 with no extensions. Use them in 3D apps and game engines.
 - **Web files** are compressed with Meshopt and WebP. The viewer needs a Meshopt decoder.
-- Units are metres in every file. For the stations, +X is forward, +Y points away from Earth and +Z is starboard.
+- Units are metres in every station and visiting-spacecraft file. For the stations, +X is forward, +Y points away from Earth and +Z is starboard.
 
 ### Use one in three.js
 
@@ -51,6 +51,54 @@ Current and planned spacecraft for the two stations. These are simplified models
 
 The docking port is at the origin, and the spacecraft extends along +X.
 
+## Deep-space spacecraft
+
+![Deep-space spacecraft](previews/deep-space.jpg)
+
+Real missions, made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Orion is NASA's capsule with a simplified service module by Space Curiosity.
+
+| Spacecraft | Standard file | Small web file | Triangles |
+|---|---|---|---|
+| ACE | [ace.glb](models/deep-space/ace.glb) (1.5 MB) | [ace.web.glb](models/deep-space/ace.web.glb) (272 KB) | 25,800 |
+| Chandra X-ray Observatory | [chandra.glb](models/deep-space/chandra.glb) (1.2 MB) | [chandra.web.glb](models/deep-space/chandra.web.glb) (347 KB) | 30,100 |
+| Curiosity | [curiosity.glb](models/deep-space/curiosity.glb) (3.0 MB) | [curiosity.web.glb](models/deep-space/curiosity.web.glb) (1.0 MB) | 48,500 |
+| DSCOVR | [dscovr.glb](models/deep-space/dscovr.glb) (463 KB) | [dscovr.web.glb](models/deep-space/dscovr.web.glb) (129 KB) | 8,800 |
+| Hubble Space Telescope | [hubble.glb](models/deep-space/hubble.glb) (537 KB) | [hubble.web.glb](models/deep-space/hubble.web.glb) (206 KB) | 7,700 |
+| Juno | [juno.glb](models/deep-space/juno.glb) (2.7 MB) | [juno.web.glb](models/deep-space/juno.web.glb) (812 KB) | 17,100 |
+| James Webb Space Telescope | [jwst.glb](models/deep-space/jwst.glb) (5.6 MB) | [jwst.web.glb](models/deep-space/jwst.web.glb) (1.2 MB) | 99,200 |
+| Lunar Reconnaissance Orbiter | [lro.glb](models/deep-space/lro.glb) (4.2 MB) | [lro.web.glb](models/deep-space/lro.web.glb) (930 KB) | 76,300 |
+| MAVEN | [maven.glb](models/deep-space/maven.glb) (2.6 MB) | [maven.web.glb](models/deep-space/maven.web.glb) (808 KB) | 44,900 |
+| Mars Odyssey | [mars-odyssey.glb](models/deep-space/mars-odyssey.glb) (1.1 MB) | [mars-odyssey.web.glb](models/deep-space/mars-odyssey.web.glb) (415 KB) | 8,600 |
+| MMS | [mms.glb](models/deep-space/mms.glb) (7.2 MB) | [mms.web.glb](models/deep-space/mms.web.glb) (1.5 MB) | 132,400 |
+| Mars Reconnaissance Orbiter | [mro.glb](models/deep-space/mro.glb) (670 KB) | [mro.web.glb](models/deep-space/mro.web.glb) (254 KB) | 14,800 |
+| New Horizons | [new-horizons.glb](models/deep-space/new-horizons.glb) (1.3 MB) | [new-horizons.web.glb](models/deep-space/new-horizons.web.glb) (336 KB) | 22,200 |
+| Orion (Artemis) | [orion.glb](models/deep-space/orion.glb) (4.5 MB) | [orion.web.glb](models/deep-space/orion.web.glb) (1.1 MB) | 54,200 |
+| OSIRIS-APEX (formerly OSIRIS-REx) | [osiris-apex.glb](models/deep-space/osiris-apex.glb) (6.0 MB) | [osiris-apex.web.glb](models/deep-space/osiris-apex.web.glb) (1.3 MB) | 176,500 |
+| Parker Solar Probe | [parker.glb](models/deep-space/parker.glb) (1.4 MB) | [parker.web.glb](models/deep-space/parker.web.glb) (483 KB) | 39,300 |
+| Perseverance | [perseverance.glb](models/deep-space/perseverance.glb) (9.2 MB) | [perseverance.web.glb](models/deep-space/perseverance.web.glb) (1.2 MB) | 156,800 |
+| Roman Space Telescope | [roman.glb](models/deep-space/roman.glb) (1.8 MB) | [roman.web.glb](models/deep-space/roman.web.glb) (430 KB) | 37,700 |
+| SOHO | [soho.glb](models/deep-space/soho.glb) (1.6 MB) | [soho.web.glb](models/deep-space/soho.web.glb) (363 KB) | 26,500 |
+| STEREO | [stereo.glb](models/deep-space/stereo.glb) (1.9 MB) | [stereo.web.glb](models/deep-space/stereo.web.glb) (380 KB) | 41,200 |
+| TESS | [tess.glb](models/deep-space/tess.glb) (880 KB) | [tess.web.glb](models/deep-space/tess.web.glb) (228 KB) | 18,300 |
+| THEMIS | [themis.glb](models/deep-space/themis.glb) (414 KB) | [themis.web.glb](models/deep-space/themis.web.glb) (130 KB) | 11,400 |
+| Voyager 1 and 2 | [voyager.glb](models/deep-space/voyager.glb) (922 KB) | [voyager.web.glb](models/deep-space/voyager.web.glb) (368 KB) | 20,400 |
+| Wind | [wind.glb](models/deep-space/wind.glb) (1.2 MB) | [wind.web.glb](models/deep-space/wind.web.glb) (253 KB) | 25,800 |
+
+Sizes follow NASA's files, whose units differ, so scale each model to fit your scene.
+
+### General stand-ins
+
+Generic spacecraft by Space Curiosity, for missions that have no public model. They are not any real spacecraft, so label them if you use them that way. Units are metres.
+
+| Type | Standard file | Small web file | Triangles |
+|---|---|---|---|
+| Orbiter with two solar wings | [standin-orbiter.glb](models/deep-space/standin-orbiter.glb) (764 KB) | [standin-orbiter.web.glb](models/deep-space/standin-orbiter.web.glb) (136 KB) | 8,800 |
+| Deep-space probe with a large dish | [standin-probe.glb](models/deep-space/standin-probe.glb) (770 KB) | [standin-probe.web.glb](models/deep-space/standin-probe.web.glb) (137 KB) | 8,900 |
+| Spinning drum | [standin-drum.glb](models/deep-space/standin-drum.glb) (597 KB) | [standin-drum.web.glb](models/deep-space/standin-drum.web.glb) (89 KB) | 1,200 |
+| Space telescope | [standin-telescope.glb](models/deep-space/standin-telescope.glb) (851 KB) | [standin-telescope.web.glb](models/deep-space/standin-telescope.web.glb) (160 KB) | 13,100 |
+| CubeSat | [standin-cubesat.glb](models/deep-space/standin-cubesat.glb) (576 KB) | [standin-cubesat.web.glb](models/deep-space/standin-cubesat.web.glb) (83 KB) | 700 |
+| Lander | [standin-lander.glb](models/deep-space/standin-lander.glb) (773 KB) | [standin-lander.web.glb](models/deep-space/standin-lander.web.glb) (138 KB) | 9,500 |
+
 ## Spacecraft icons
 
 ![All 43 spacecraft icons](previews/icons.png)
@@ -75,6 +123,8 @@ Free to use, including commercially, under [CC BY 4.0](LICENSE), with credit. NA
 **Tiangong, Shenzhou or Tianzhou:** `"tianGong" by w29572227, CC BY 4.0, modified by Tiangong Explorer and Space Curiosity (spacecuriosity.com)`
 
 **Other visiting spacecraft:** `Spacecraft model by Space Curiosity (spacecuriosity.com), CC BY 4.0`
+
+**Deep-space spacecraft:** `Spacecraft model: NASA, modified by Space Curiosity (spacecuriosity.com)`
 
 **Icons:** `Spacecraft icons by Space Curiosity (spacecuriosity.com), CC BY 4.0`
 
