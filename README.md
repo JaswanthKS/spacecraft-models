@@ -11,7 +11,7 @@ Free 3D models of spacecraft, ready for websites, apps and games. Made for [spac
 | [Space stations](#space-stations) | The ISS and Tiangong, plus Shenzhou and Tianzhou | [models](models) |
 | [Visiting spacecraft](#visiting-spacecraft) | 11 crew and cargo ships | [models](models) |
 | [Deep-space spacecraft](#deep-space-spacecraft) | 25 missions, from Voyager to Webb, made from NASA's files | [models/deep-space](models/deep-space) |
-| [Our own deep-space spacecraft](#our-own-deep-space-spacecraft) | 14 more missions, built by us from published sizes and pictures | [models/deep-space](models/deep-space) |
+| [Our own deep-space spacecraft](#our-own-deep-space-spacecraft) | 19 more missions, built by us from published sizes and pictures | [models/deep-space](models/deep-space) |
 | [General stand-ins](#general-stand-ins) | 6 generic spacecraft for missions with no public model | [models/deep-space](models/deep-space) |
 | [Icons](#spacecraft-icons) | 43 matching SVG drawings in two styles | [icons](icons) |
 
@@ -125,6 +125,7 @@ Also pictured at the top. Simplified models of real missions, built by Space Cur
 
 | Spacecraft | Standard file | Small web file | Triangles |
 |---|---|---|---|
+| BepiColombo (Mercury Planetary Orbiter) | [bepicolombo.glb](models/deep-space/bepicolombo.glb) (849 KB) | [bepicolombo.web.glb](models/deep-space/bepicolombo.web.glb) (162 KB) | 12,100 |
 | BioSentinel | [biosentinel.glb](models/deep-space/biosentinel.glb) (757 KB) | [biosentinel.web.glb](models/deep-space/biosentinel.web.glb) (113 KB) | 6,000 |
 | CAPSTONE | [capstone.glb](models/deep-space/capstone.glb) (601 KB) | [capstone.web.glb](models/deep-space/capstone.web.glb) (93 KB) | 1,500 |
 | Carruthers Geocorona Observatory | [carruthers.glb](models/deep-space/carruthers.glb) (620 KB) | [carruthers.web.glb](models/deep-space/carruthers.web.glb) (101 KB) | 2,100 |
@@ -132,15 +133,19 @@ Also pictured at the top. Simplified models of real missions, built by Space Cur
 | Chandrayaan-3 lander | [chandrayaan-3.glb](models/deep-space/chandrayaan-3.glb) (970 KB) | [chandrayaan-3.web.glb](models/deep-space/chandrayaan-3.web.glb) (207 KB) | 16,900 |
 | Danuri | [danuri.glb](models/deep-space/danuri.glb) (867 KB) | [danuri.web.glb](models/deep-space/danuri.web.glb) (178 KB) | 13,500 |
 | ESCAPADE | [escapade.glb](models/deep-space/escapade.glb) (807 KB) | [escapade.web.glb](models/deep-space/escapade.web.glb) (154 KB) | 11,000 |
+| Gaia | [gaia.glb](models/deep-space/gaia.glb) (899 KB) | [gaia.web.glb](models/deep-space/gaia.web.glb) (182 KB) | 11,300 |
 | Hayabusa2 | [hayabusa2.glb](models/deep-space/hayabusa2.glb) (918 KB) | [hayabusa2.web.glb](models/deep-space/hayabusa2.web.glb) (183 KB) | 14,500 |
 | Hope (Emirates Mars Mission) | [hope.glb](models/deep-space/hope.glb) (898 KB) | [hope.web.glb](models/deep-space/hope.web.glb) (178 KB) | 15,200 |
 | IMAP | [imap.glb](models/deep-space/imap.glb) (680 KB) | [imap.web.glb](models/deep-space/imap.web.glb) (120 KB) | 5,200 |
 | Lucy | [lucy.glb](models/deep-space/lucy.glb) (969 KB) | [lucy.web.glb](models/deep-space/lucy.web.glb) (198 KB) | 15,300 |
+| Mars Express | [mars-express.glb](models/deep-space/mars-express.glb) (937 KB) | [mars-express.web.glb](models/deep-space/mars-express.web.glb) (190 KB) | 14,800 |
 | MMX | [mmx.glb](models/deep-space/mmx.glb) (1.2 MB) | [mmx.web.glb](models/deep-space/mmx.web.glb) (281 KB) | 26,800 |
 | Psyche | [psyche.glb](models/deep-space/psyche.glb) (865 KB) | [psyche.web.glb](models/deep-space/psyche.web.glb) (166 KB) | 9,700 |
 | SWFO-L1 (now SOLAR-1) | [swfo-l1.glb](models/deep-space/swfo-l1.glb) (937 KB) | [swfo-l1.web.glb](models/deep-space/swfo-l1.web.glb) (206 KB) | 15,100 |
+| Trace Gas Orbiter (ExoMars) | [trace-gas-orbiter.glb](models/deep-space/trace-gas-orbiter.glb) (1.1 MB) | [trace-gas-orbiter.web.glb](models/deep-space/trace-gas-orbiter.web.glb) (254 KB) | 22,200 |
+| XMM-Newton | [xmm-newton.glb](models/deep-space/xmm-newton.glb) (912 KB) | [xmm-newton.web.glb](models/deep-space/xmm-newton.web.glb) (182 KB) | 11,900 |
 
-The Chandrayaan-3 lander is shown landed, with its ramp down.
+The Chandrayaan-3 lander is shown landed, with its ramp down. BepiColombo is ESA's Mercury orbiter alone, as it flies since the mission's parts separated in 2026.
 
 ## General stand-ins
 

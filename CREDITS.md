@@ -6,7 +6,7 @@
 | `models/tiangong*.glb`, `models/shenzhou*.glb`, `models/tianzhou*.glb` | "tianGong" by w29572227 | CC BY 4.0 |
 | `models/crew-dragon*.glb`, `models/cargo-dragon*.glb`, `models/starliner*.glb`, `models/soyuz*.glb`, `models/progress*.glb`, `models/cygnus*.glb`, `models/htv-x*.glb`, `models/dream-chaser*.glb`, `models/mengzhou*.glb`, `models/qingzhou*.glb`, `models/haolong*.glb` | Space Curiosity | CC BY 4.0 |
 | `models/deep-space/*.glb`, except our own models and the stand-ins | NASA, from [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources). Europa Clipper is from NASA's [Europa Clipper downloads](https://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/europa-clipper-downloadable-3d-model/). Orion's service module is by Space Curiosity. | NASA releases its files free and without copyright. Our changes are CC BY 4.0. |
-| `models/deep-space/biosentinel*.glb`, `models/deep-space/capstone*.glb`, `models/deep-space/carruthers*.glb`, `models/deep-space/chandrayaan-2*.glb`, `models/deep-space/chandrayaan-3*.glb`, `models/deep-space/danuri*.glb`, `models/deep-space/escapade*.glb`, `models/deep-space/hayabusa2*.glb`, `models/deep-space/hope*.glb`, `models/deep-space/imap*.glb`, `models/deep-space/lucy*.glb`, `models/deep-space/mmx*.glb`, `models/deep-space/psyche*.glb`, `models/deep-space/swfo-l1*.glb`, `models/deep-space/standin-*.glb` | Space Curiosity | CC BY 4.0 |
+| `models/deep-space/biosentinel*.glb`, `models/deep-space/capstone*.glb`, `models/deep-space/carruthers*.glb`, `models/deep-space/chandrayaan-2*.glb`, `models/deep-space/chandrayaan-3*.glb`, `models/deep-space/danuri*.glb`, `models/deep-space/escapade*.glb`, `models/deep-space/hayabusa2*.glb`, `models/deep-space/hope*.glb`, `models/deep-space/imap*.glb`, `models/deep-space/lucy*.glb`, `models/deep-space/mmx*.glb`, `models/deep-space/psyche*.glb`, `models/deep-space/swfo-l1*.glb`, `models/deep-space/bepicolombo*.glb`, `models/deep-space/gaia*.glb`, `models/deep-space/mars-express*.glb`, `models/deep-space/trace-gas-orbiter*.glb`, `models/deep-space/xmm-newton*.glb`, `models/deep-space/standin-*.glb` | Space Curiosity | CC BY 4.0 |
 | `icons/` and `previews/` | Space Curiosity | CC BY 4.0. The preview pictures show the models above, so credit those too. |
 
 The full licence text is in [LICENSE](LICENSE), or at https://creativecommons.org/licenses/by/4.0/.
@@ -14,6 +14,8 @@ The full licence text is in [LICENSE](LICENSE), or at https://creativecommons.or
 ## International Space Station
 
 What Space Curiosity changed: corrected the mirroring, set units to metres, simplified the mesh, removed small hardware, made the radiators plain white, copied two roll-out solar arrays to the 2A and 3B positions, reduced the textures, and removed space agency logos and some patches.
+
+ESA has not endorsed this work, and none of its model files are used or included.
 
 NASA has not endorsed this work. Follow NASA's [media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
 
@@ -57,6 +59,8 @@ What Space Curiosity changed: simplified the heavier meshes, reduced the texture
 | `voyager` | Voyager Probe (B) |
 | `wind` | Wind |
 
-These 14 are Space Curiosity's own simplified models, not space agency files: BioSentinel, CAPSTONE, Carruthers Geocorona Observatory, Chandrayaan-2 orbiter, Chandrayaan-3 lander, Danuri, ESCAPADE, Hayabusa2, Hope (Emirates Mars Mission), IMAP, Lucy, MMX, Psyche, SWFO-L1 (now SOLAR-1). We built them from published sizes and pictures.
+These 19 are Space Curiosity's own simplified models, not space agency files: BepiColombo (Mercury Planetary Orbiter), BioSentinel, CAPSTONE, Carruthers Geocorona Observatory, Chandrayaan-2 orbiter, Chandrayaan-3 lander, Danuri, ESCAPADE, Gaia, Hayabusa2, Hope (Emirates Mars Mission), IMAP, Lucy, Mars Express, MMX, Psyche, SWFO-L1 (now SOLAR-1), Trace Gas Orbiter, XMM-Newton. We built them from published sizes and pictures.
+
+ESA has not endorsed this work, and none of its model files are used or included.
 
 NASA has not endorsed this work. Follow NASA's [media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
