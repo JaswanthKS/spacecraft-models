@@ -19,7 +19,7 @@ Free 3D models of spacecraft, ready for websites, apps and games. Made for [spac
 
 Every model comes in two versions:
 
-- **Standard** (`name.glb`): plain glTF 2.0 with no extensions. Use it in Blender, 3D apps and game engines.
+- **Standard** (`name.glb`): glTF 2.0. The high-detail Europa Clipper GLB uses KHR_mesh_quantization to fit the upload limit. All other standard files use no extensions. Use it in Blender, 3D apps and game engines.
 - **Web** (`name.web.glb`): much smaller, compressed with Meshopt and WebP. The viewer needs a Meshopt decoder.
 
 To download one, open its link in the tables below and choose **Download raw file**.
@@ -87,35 +87,37 @@ The docking port is at the origin, and the spacecraft extends along +X. Units ar
 
 ## Deep-space spacecraft
 
+The December 2026 high-detail update covers all 44 mission models and six stand-ins below. Both formats retain the standard geometry. They include baked contact shading, revised finishes and selected solar-cell and foil textures. The patterns are illustrative. The web files use Meshopt and WebP. File sizes are rounded to decimal KB. [File hashes and sizes](models/deep-space/checksums.csv).
+
 Pictured at the top. Real missions, made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Orion is NASA's capsule with a simplified service module by Space Curiosity.
 
 | Spacecraft | Standard file | Small web file | Triangles |
 |---|---|---|---|
-| ACE | [ace.glb](models/deep-space/ace.glb) (1.5 MB) | [ace.web.glb](models/deep-space/ace.web.glb) (272 KB) | 25,800 |
-| Chandra X-ray Observatory | [chandra.glb](models/deep-space/chandra.glb) (1.2 MB) | [chandra.web.glb](models/deep-space/chandra.web.glb) (347 KB) | 30,100 |
-| Curiosity | [curiosity.glb](models/deep-space/curiosity.glb) (3.0 MB) | [curiosity.web.glb](models/deep-space/curiosity.web.glb) (1.0 MB) | 48,500 |
-| DSCOVR | [dscovr.glb](models/deep-space/dscovr.glb) (463 KB) | [dscovr.web.glb](models/deep-space/dscovr.web.glb) (129 KB) | 8,800 |
-| Europa Clipper | [europa-clipper.glb](models/deep-space/europa-clipper.glb) (14.4 MB) | [europa-clipper.web.glb](models/deep-space/europa-clipper.web.glb) (1.7 MB) | 62,200 |
-| Hubble Space Telescope | [hubble.glb](models/deep-space/hubble.glb) (537 KB) | [hubble.web.glb](models/deep-space/hubble.web.glb) (206 KB) | 7,700 |
-| Juno | [juno.glb](models/deep-space/juno.glb) (2.7 MB) | [juno.web.glb](models/deep-space/juno.web.glb) (812 KB) | 17,100 |
-| James Webb Space Telescope | [jwst.glb](models/deep-space/jwst.glb) (5.6 MB) | [jwst.web.glb](models/deep-space/jwst.web.glb) (1.2 MB) | 99,200 |
-| Lunar Reconnaissance Orbiter | [lro.glb](models/deep-space/lro.glb) (4.2 MB) | [lro.web.glb](models/deep-space/lro.web.glb) (930 KB) | 76,300 |
-| MAVEN | [maven.glb](models/deep-space/maven.glb) (2.6 MB) | [maven.web.glb](models/deep-space/maven.web.glb) (808 KB) | 44,900 |
-| Mars Odyssey | [mars-odyssey.glb](models/deep-space/mars-odyssey.glb) (1.1 MB) | [mars-odyssey.web.glb](models/deep-space/mars-odyssey.web.glb) (415 KB) | 8,600 |
-| MMS | [mms.glb](models/deep-space/mms.glb) (7.2 MB) | [mms.web.glb](models/deep-space/mms.web.glb) (1.5 MB) | 132,400 |
-| Mars Reconnaissance Orbiter | [mro.glb](models/deep-space/mro.glb) (670 KB) | [mro.web.glb](models/deep-space/mro.web.glb) (254 KB) | 14,800 |
-| New Horizons | [new-horizons.glb](models/deep-space/new-horizons.glb) (1.3 MB) | [new-horizons.web.glb](models/deep-space/new-horizons.web.glb) (336 KB) | 22,200 |
-| Orion (Artemis) | [orion.glb](models/deep-space/orion.glb) (4.5 MB) | [orion.web.glb](models/deep-space/orion.web.glb) (1.1 MB) | 54,200 |
-| OSIRIS-APEX (formerly OSIRIS-REx) | [osiris-apex.glb](models/deep-space/osiris-apex.glb) (6.0 MB) | [osiris-apex.web.glb](models/deep-space/osiris-apex.web.glb) (1.3 MB) | 176,500 |
-| Parker Solar Probe | [parker.glb](models/deep-space/parker.glb) (1.4 MB) | [parker.web.glb](models/deep-space/parker.web.glb) (483 KB) | 39,300 |
-| Perseverance | [perseverance.glb](models/deep-space/perseverance.glb) (9.2 MB) | [perseverance.web.glb](models/deep-space/perseverance.web.glb) (1.2 MB) | 156,800 |
-| Roman Space Telescope | [roman.glb](models/deep-space/roman.glb) (1.8 MB) | [roman.web.glb](models/deep-space/roman.web.glb) (430 KB) | 37,700 |
-| SOHO | [soho.glb](models/deep-space/soho.glb) (1.6 MB) | [soho.web.glb](models/deep-space/soho.web.glb) (363 KB) | 26,500 |
-| STEREO | [stereo.glb](models/deep-space/stereo.glb) (1.9 MB) | [stereo.web.glb](models/deep-space/stereo.web.glb) (380 KB) | 41,200 |
-| TESS | [tess.glb](models/deep-space/tess.glb) (880 KB) | [tess.web.glb](models/deep-space/tess.web.glb) (228 KB) | 18,300 |
-| THEMIS | [themis.glb](models/deep-space/themis.glb) (414 KB) | [themis.web.glb](models/deep-space/themis.web.glb) (130 KB) | 11,400 |
-| Voyager 1 and 2 | [voyager.glb](models/deep-space/voyager.glb) (922 KB) | [voyager.web.glb](models/deep-space/voyager.web.glb) (368 KB) | 20,400 |
-| Wind | [wind.glb](models/deep-space/wind.glb) (1.2 MB) | [wind.web.glb](models/deep-space/wind.web.glb) (253 KB) | 25,800 |
+| ACE | [ace.glb](models/deep-space/ace.glb) (1912 KB) | [ace.web.glb](models/deep-space/ace.web.glb) (539 KB) | 25,778 |
+| Chandra X-ray Observatory | [chandra.glb](models/deep-space/chandra.glb) (1781 KB) | [chandra.web.glb](models/deep-space/chandra.web.glb) (552 KB) | 30,132 |
+| Curiosity | [curiosity.glb](models/deep-space/curiosity.glb) (3273 KB) | [curiosity.web.glb](models/deep-space/curiosity.web.glb) (1525 KB) | 48,492 |
+| DSCOVR | [dscovr.glb](models/deep-space/dscovr.glb) (538 KB) | [dscovr.web.glb](models/deep-space/dscovr.web.glb) (182 KB) | 8,786 |
+| Europa Clipper | [europa-clipper.glb](models/deep-space/europa-clipper.glb) (11641 KB) | [europa-clipper.web.glb](models/deep-space/europa-clipper.web.glb) (4457 KB) | 175,833 |
+| Hubble Space Telescope | [hubble.glb](models/deep-space/hubble.glb) (570 KB) | [hubble.web.glb](models/deep-space/hubble.web.glb) (318 KB) | 7,672 |
+| Juno | [juno.glb](models/deep-space/juno.glb) (3233 KB) | [juno.web.glb](models/deep-space/juno.web.glb) (1390 KB) | 17,124 |
+| James Webb Space Telescope | [jwst.glb](models/deep-space/jwst.glb) (7213 KB) | [jwst.web.glb](models/deep-space/jwst.web.glb) (2069 KB) | 99,239 |
+| Lunar Reconnaissance Orbiter | [lro.glb](models/deep-space/lro.glb) (5919 KB) | [lro.web.glb](models/deep-space/lro.web.glb) (1685 KB) | 76,349 |
+| MAVEN | [maven.glb](models/deep-space/maven.glb) (3250 KB) | [maven.web.glb](models/deep-space/maven.web.glb) (1300 KB) | 44,915 |
+| Mars Odyssey | [mars-odyssey.glb](models/deep-space/mars-odyssey.glb) (1643 KB) | [mars-odyssey.web.glb](models/deep-space/mars-odyssey.web.glb) (813 KB) | 8,642 |
+| MMS | [mms.glb](models/deep-space/mms.glb) (8213 KB) | [mms.web.glb](models/deep-space/mms.web.glb) (1961 KB) | 132,397 |
+| Mars Reconnaissance Orbiter | [mro.glb](models/deep-space/mro.glb) (1215 KB) | [mro.web.glb](models/deep-space/mro.web.glb) (492 KB) | 14,753 |
+| New Horizons | [new-horizons.glb](models/deep-space/new-horizons.glb) (2084 KB) | [new-horizons.web.glb](models/deep-space/new-horizons.web.glb) (618 KB) | 22,214 |
+| Orion (Artemis) | [orion.glb](models/deep-space/orion.glb) (5068 KB) | [orion.web.glb](models/deep-space/orion.web.glb) (1335 KB) | 54,224 |
+| OSIRIS-APEX (formerly OSIRIS-REx) | [osiris-apex.glb](models/deep-space/osiris-apex.glb) (7677 KB) | [osiris-apex.web.glb](models/deep-space/osiris-apex.web.glb) (2008 KB) | 176,537 |
+| Parker Solar Probe | [parker.glb](models/deep-space/parker.glb) (2053 KB) | [parker.web.glb](models/deep-space/parker.web.glb) (710 KB) | 39,257 |
+| Perseverance | [perseverance.glb](models/deep-space/perseverance.glb) (9503 KB) | [perseverance.web.glb](models/deep-space/perseverance.web.glb) (3083 KB) | 156,794 |
+| Roman Space Telescope | [roman.glb](models/deep-space/roman.glb) (2296 KB) | [roman.web.glb](models/deep-space/roman.web.glb) (667 KB) | 37,680 |
+| SOHO | [soho.glb](models/deep-space/soho.glb) (1858 KB) | [soho.web.glb](models/deep-space/soho.web.glb) (483 KB) | 26,547 |
+| STEREO | [stereo.glb](models/deep-space/stereo.glb) (2231 KB) | [stereo.web.glb](models/deep-space/stereo.web.glb) (580 KB) | 41,169 |
+| TESS | [tess.glb](models/deep-space/tess.glb) (1015 KB) | [tess.web.glb](models/deep-space/tess.web.glb) (298 KB) | 18,314 |
+| THEMIS | [themis.glb](models/deep-space/themis.glb) (936 KB) | [themis.web.glb](models/deep-space/themis.web.glb) (282 KB) | 11,424 |
+| Voyager 1 and 2 | [voyager.glb](models/deep-space/voyager.glb) (992 KB) | [voyager.web.glb](models/deep-space/voyager.web.glb) (492 KB) | 20,390 |
+| Wind | [wind.glb](models/deep-space/wind.glb) (1509 KB) | [wind.web.glb](models/deep-space/wind.web.glb) (432 KB) | 25,844 |
 
 Sizes follow NASA's files, whose units differ, so scale each model to fit your scene.
 
@@ -125,25 +127,25 @@ Also pictured at the top. Simplified models of real missions, built by Space Cur
 
 | Spacecraft | Standard file | Small web file | Triangles |
 |---|---|---|---|
-| BepiColombo (Mercury Planetary Orbiter) | [bepicolombo.glb](models/deep-space/bepicolombo.glb) (849 KB) | [bepicolombo.web.glb](models/deep-space/bepicolombo.web.glb) (162 KB) | 12,100 |
-| BioSentinel | [biosentinel.glb](models/deep-space/biosentinel.glb) (757 KB) | [biosentinel.web.glb](models/deep-space/biosentinel.web.glb) (113 KB) | 6,000 |
-| CAPSTONE | [capstone.glb](models/deep-space/capstone.glb) (601 KB) | [capstone.web.glb](models/deep-space/capstone.web.glb) (93 KB) | 1,500 |
-| Carruthers Geocorona Observatory | [carruthers.glb](models/deep-space/carruthers.glb) (620 KB) | [carruthers.web.glb](models/deep-space/carruthers.web.glb) (101 KB) | 2,100 |
-| Chandrayaan-2 orbiter | [chandrayaan-2.glb](models/deep-space/chandrayaan-2.glb) (912 KB) | [chandrayaan-2.web.glb](models/deep-space/chandrayaan-2.web.glb) (184 KB) | 15,400 |
-| Chandrayaan-3 lander | [chandrayaan-3.glb](models/deep-space/chandrayaan-3.glb) (970 KB) | [chandrayaan-3.web.glb](models/deep-space/chandrayaan-3.web.glb) (207 KB) | 16,900 |
-| Danuri | [danuri.glb](models/deep-space/danuri.glb) (867 KB) | [danuri.web.glb](models/deep-space/danuri.web.glb) (178 KB) | 13,500 |
-| ESCAPADE | [escapade.glb](models/deep-space/escapade.glb) (807 KB) | [escapade.web.glb](models/deep-space/escapade.web.glb) (154 KB) | 11,000 |
-| Gaia | [gaia.glb](models/deep-space/gaia.glb) (899 KB) | [gaia.web.glb](models/deep-space/gaia.web.glb) (182 KB) | 11,300 |
-| Hayabusa2 | [hayabusa2.glb](models/deep-space/hayabusa2.glb) (918 KB) | [hayabusa2.web.glb](models/deep-space/hayabusa2.web.glb) (183 KB) | 14,500 |
-| Hope (Emirates Mars Mission) | [hope.glb](models/deep-space/hope.glb) (898 KB) | [hope.web.glb](models/deep-space/hope.web.glb) (178 KB) | 15,200 |
-| IMAP | [imap.glb](models/deep-space/imap.glb) (680 KB) | [imap.web.glb](models/deep-space/imap.web.glb) (120 KB) | 5,200 |
-| Lucy | [lucy.glb](models/deep-space/lucy.glb) (969 KB) | [lucy.web.glb](models/deep-space/lucy.web.glb) (198 KB) | 15,300 |
-| Mars Express | [mars-express.glb](models/deep-space/mars-express.glb) (937 KB) | [mars-express.web.glb](models/deep-space/mars-express.web.glb) (190 KB) | 14,800 |
-| MMX | [mmx.glb](models/deep-space/mmx.glb) (1.2 MB) | [mmx.web.glb](models/deep-space/mmx.web.glb) (281 KB) | 26,800 |
-| Psyche | [psyche.glb](models/deep-space/psyche.glb) (865 KB) | [psyche.web.glb](models/deep-space/psyche.web.glb) (166 KB) | 9,700 |
-| SWFO-L1 (now SOLAR-1) | [swfo-l1.glb](models/deep-space/swfo-l1.glb) (937 KB) | [swfo-l1.web.glb](models/deep-space/swfo-l1.web.glb) (206 KB) | 15,100 |
-| Trace Gas Orbiter (ExoMars) | [trace-gas-orbiter.glb](models/deep-space/trace-gas-orbiter.glb) (1.1 MB) | [trace-gas-orbiter.web.glb](models/deep-space/trace-gas-orbiter.web.glb) (254 KB) | 22,200 |
-| XMM-Newton | [xmm-newton.glb](models/deep-space/xmm-newton.glb) (912 KB) | [xmm-newton.web.glb](models/deep-space/xmm-newton.web.glb) (182 KB) | 11,900 |
+| BepiColombo (Mercury Planetary Orbiter) | [bepicolombo.glb](models/deep-space/bepicolombo.glb) (887 KB) | [bepicolombo.web.glb](models/deep-space/bepicolombo.web.glb) (226 KB) | 12,104 |
+| BioSentinel | [biosentinel.glb](models/deep-space/biosentinel.glb) (788 KB) | [biosentinel.web.glb](models/deep-space/biosentinel.web.glb) (172 KB) | 6,036 |
+| CAPSTONE | [capstone.glb](models/deep-space/capstone.glb) (611 KB) | [capstone.web.glb](models/deep-space/capstone.web.glb) (145 KB) | 1,542 |
+| Carruthers Geocorona Observatory | [carruthers.glb](models/deep-space/carruthers.glb) (631 KB) | [carruthers.web.glb](models/deep-space/carruthers.web.glb) (156 KB) | 2,100 |
+| Chandrayaan-2 orbiter | [chandrayaan-2.glb](models/deep-space/chandrayaan-2.glb) (954 KB) | [chandrayaan-2.web.glb](models/deep-space/chandrayaan-2.web.glb) (255 KB) | 15,396 |
+| Chandrayaan-3 lander | [chandrayaan-3.glb](models/deep-space/chandrayaan-3.glb) (1018 KB) | [chandrayaan-3.web.glb](models/deep-space/chandrayaan-3.web.glb) (280 KB) | 16,922 |
+| Danuri | [danuri.glb](models/deep-space/danuri.glb) (904 KB) | [danuri.web.glb](models/deep-space/danuri.web.glb) (243 KB) | 13,452 |
+| ESCAPADE | [escapade.glb](models/deep-space/escapade.glb) (838 KB) | [escapade.web.glb](models/deep-space/escapade.web.glb) (212 KB) | 11,040 |
+| Gaia | [gaia.glb](models/deep-space/gaia.glb) (941 KB) | [gaia.web.glb](models/deep-space/gaia.web.glb) (258 KB) | 11,324 |
+| Hayabusa2 | [hayabusa2.glb](models/deep-space/hayabusa2.glb) (963 KB) | [hayabusa2.web.glb](models/deep-space/hayabusa2.web.glb) (252 KB) | 14,524 |
+| Hope (Emirates Mars Mission) | [hope.glb](models/deep-space/hope.glb) (939 KB) | [hope.web.glb](models/deep-space/hope.web.glb) (244 KB) | 15,200 |
+| IMAP | [imap.glb](models/deep-space/imap.glb) (698 KB) | [imap.web.glb](models/deep-space/imap.web.glb) (176 KB) | 5,184 |
+| Lucy | [lucy.glb](models/deep-space/lucy.glb) (1019 KB) | [lucy.web.glb](models/deep-space/lucy.web.glb) (277 KB) | 15,256 |
+| Mars Express | [mars-express.glb](models/deep-space/mars-express.glb) (980 KB) | [mars-express.web.glb](models/deep-space/mars-express.web.glb) (259 KB) | 14,760 |
+| MMX | [mmx.glb](models/deep-space/mmx.glb) (1261 KB) | [mmx.web.glb](models/deep-space/mmx.web.glb) (363 KB) | 26,812 |
+| Psyche | [psyche.glb](models/deep-space/psyche.glb) (901 KB) | [psyche.web.glb](models/deep-space/psyche.web.glb) (233 KB) | 9,724 |
+| SWFO-L1 (now SOLAR-1) | [swfo-l1.glb](models/deep-space/swfo-l1.glb) (987 KB) | [swfo-l1.web.glb](models/deep-space/swfo-l1.web.glb) (274 KB) | 15,071 |
+| Trace Gas Orbiter (ExoMars) | [trace-gas-orbiter.glb](models/deep-space/trace-gas-orbiter.glb) (1178 KB) | [trace-gas-orbiter.web.glb](models/deep-space/trace-gas-orbiter.web.glb) (336 KB) | 22,152 |
+| XMM-Newton | [xmm-newton.glb](models/deep-space/xmm-newton.glb) (953 KB) | [xmm-newton.web.glb](models/deep-space/xmm-newton.web.glb) (250 KB) | 11,876 |
 
 The Chandrayaan-3 lander is shown landed, with its ramp down. BepiColombo is ESA's Mercury orbiter alone, as it flies since the mission's parts separated in 2026.
 
@@ -153,12 +155,12 @@ Generic spacecraft by Space Curiosity, for missions that have no public model. T
 
 | Type | Standard file | Small web file | Triangles |
 |---|---|---|---|
-| Orbiter with two solar wings | [standin-orbiter.glb](models/deep-space/standin-orbiter.glb) (764 KB) | [standin-orbiter.web.glb](models/deep-space/standin-orbiter.web.glb) (136 KB) | 8,800 |
-| Deep-space probe with a large dish | [standin-probe.glb](models/deep-space/standin-probe.glb) (770 KB) | [standin-probe.web.glb](models/deep-space/standin-probe.web.glb) (137 KB) | 8,900 |
-| Spinning drum | [standin-drum.glb](models/deep-space/standin-drum.glb) (597 KB) | [standin-drum.web.glb](models/deep-space/standin-drum.web.glb) (89 KB) | 1,200 |
-| Space telescope | [standin-telescope.glb](models/deep-space/standin-telescope.glb) (851 KB) | [standin-telescope.web.glb](models/deep-space/standin-telescope.web.glb) (160 KB) | 13,100 |
-| CubeSat | [standin-cubesat.glb](models/deep-space/standin-cubesat.glb) (576 KB) | [standin-cubesat.web.glb](models/deep-space/standin-cubesat.web.glb) (83 KB) | 700 |
-| Lander | [standin-lander.glb](models/deep-space/standin-lander.glb) (773 KB) | [standin-lander.web.glb](models/deep-space/standin-lander.web.glb) (138 KB) | 9,500 |
+| Orbiter with two solar wings | [standin-orbiter.glb](models/deep-space/standin-orbiter.glb) (789 KB) | [standin-orbiter.web.glb](models/deep-space/standin-orbiter.web.glb) (197 KB) | 8,832 |
+| Deep-space probe with a large dish | [standin-probe.glb](models/deep-space/standin-probe.glb) (796 KB) | [standin-probe.web.glb](models/deep-space/standin-probe.web.glb) (198 KB) | 8,944 |
+| Spinning drum | [standin-drum.glb](models/deep-space/standin-drum.glb) (603 KB) | [standin-drum.web.glb](models/deep-space/standin-drum.web.glb) (143 KB) | 1,216 |
+| Space telescope | [standin-telescope.glb](models/deep-space/standin-telescope.glb) (886 KB) | [standin-telescope.web.glb](models/deep-space/standin-telescope.web.glb) (224 KB) | 13,108 |
+| CubeSat | [standin-cubesat.glb](models/deep-space/standin-cubesat.glb) (580 KB) | [standin-cubesat.web.glb](models/deep-space/standin-cubesat.web.glb) (137 KB) | 656 |
+| Lander | [standin-lander.glb](models/deep-space/standin-lander.glb) (800 KB) | [standin-lander.web.glb](models/deep-space/standin-lander.web.glb) (198 KB) | 9,462 |
 
 ## Spacecraft icons
 
