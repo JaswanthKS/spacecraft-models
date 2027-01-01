@@ -29,7 +29,7 @@ If you use these three models, you must credit w29572227.
 
 ## Deep-space spacecraft
 
-What Space Curiosity changed: simplified the heavier meshes, reduced the textures, replaced flat colours with metal, foil and solar-cell finishes, and removed helper objects.
+What Space Curiosity changed: simplified the heavier meshes, reduced the textures, replaced flat colours with metal, foil and solar-cell finishes, and removed helper objects. Perseverance is held at the 10-second mark of NASA's animation, with its mast up and its arm out.
 
 | File | NASA's name for it |
 |---|---|
@@ -39,6 +39,7 @@ What Space Curiosity changed: simplified the heavier meshes, reduced the texture
 | `dscovr` | Deep Space Climate Observatory (DSCOVR) (Triana) |
 | `europa-clipper` | Europa Clipper Downloadable 3D Model |
 | `hubble` | Hubble Space Telescope (A) |
+| `ingenuity` | Ingenuity Mars Helicopter |
 | `juno` | Juno (A) |
 | `jwst` | James Webb Space Telescope (B) |
 | `lro` | Lunar Reconnaissance Orbiter (A) |

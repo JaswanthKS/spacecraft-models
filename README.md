@@ -10,7 +10,7 @@ Free 3D models of spacecraft, ready for websites, apps and games. Made for [spac
 |---|---|---|
 | [Space stations](#space-stations) | The ISS and Tiangong, plus Shenzhou and Tianzhou | [models](models) |
 | [Visiting spacecraft](#visiting-spacecraft) | 11 crew and cargo ships | [models](models) |
-| [Deep-space spacecraft](#deep-space-spacecraft) | 25 missions, from Voyager to Webb, made from NASA's files | [models/deep-space](models/deep-space) |
+| [Deep-space spacecraft](#deep-space-spacecraft) | 26 missions, from Voyager to Webb, made from NASA's files | [models/deep-space](models/deep-space) |
 | [Our own deep-space spacecraft](#our-own-deep-space-spacecraft) | 19 more missions, built by us from published sizes and pictures | [models/deep-space](models/deep-space) |
 | [General stand-ins](#general-stand-ins) | 6 generic spacecraft for missions with no public model | [models/deep-space](models/deep-space) |
 | [Icons](#spacecraft-icons) | 43 matching SVG drawings in two styles | [icons](icons) |
@@ -87,9 +87,9 @@ The docking port is at the origin, and the spacecraft extends along +X. Units ar
 
 ## Deep-space spacecraft
 
-The December 2026 high-detail update covers all 44 mission models and six stand-ins below. Both formats retain the standard geometry. They include baked contact shading, revised finishes and selected solar-cell and foil textures. The patterns are illustrative. The web files use Meshopt and WebP. File sizes are rounded to decimal KB. [File hashes and sizes](models/deep-space/checksums.csv).
+The December 2026 high-detail update covers the mission models and six stand-ins below, except Perseverance and Ingenuity. Both formats retain the standard geometry. They include baked contact shading, revised finishes and selected solar-cell and foil textures. The patterns are illustrative. The web files use Meshopt and WebP. File sizes are rounded to decimal KB. [File hashes and sizes](models/deep-space/checksums.csv).
 
-Pictured at the top. Real missions, made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Orion is NASA's capsule with a simplified service module by Space Curiosity.
+Pictured at the top. Real missions, made from NASA's own public 3D files. We reduced their size and set metal, foil and solar-cell finishes from NASA's material names. New Horizons is assembled from NASA's 3D-print parts. Perseverance has its mast up and its arm out, as in NASA's own animation. Orion is NASA's capsule with a simplified service module by Space Curiosity.
 
 | Spacecraft | Standard file | Small web file | Triangles |
 |---|---|---|---|
@@ -100,6 +100,7 @@ Pictured at the top. Real missions, made from NASA's own public 3D files. We red
 | Europa Clipper | [europa-clipper.glb](models/deep-space/europa-clipper.glb) (11641 KB) | [europa-clipper.web.glb](models/deep-space/europa-clipper.web.glb) (4457 KB) | 175,833 |
 | Hubble Space Telescope | [hubble.glb](models/deep-space/hubble.glb) (570 KB) | [hubble.web.glb](models/deep-space/hubble.web.glb) (318 KB) | 7,672 |
 | Juno | [juno.glb](models/deep-space/juno.glb) (3233 KB) | [juno.web.glb](models/deep-space/juno.web.glb) (1390 KB) | 17,124 |
+| Ingenuity Mars Helicopter | [ingenuity.glb](models/deep-space/ingenuity.glb) (3648 KB) | [ingenuity.web.glb](models/deep-space/ingenuity.web.glb) (382 KB) | 9,124 |
 | James Webb Space Telescope | [jwst.glb](models/deep-space/jwst.glb) (7213 KB) | [jwst.web.glb](models/deep-space/jwst.web.glb) (2069 KB) | 99,239 |
 | Lunar Reconnaissance Orbiter | [lro.glb](models/deep-space/lro.glb) (5919 KB) | [lro.web.glb](models/deep-space/lro.web.glb) (1685 KB) | 76,349 |
 | MAVEN | [maven.glb](models/deep-space/maven.glb) (3250 KB) | [maven.web.glb](models/deep-space/maven.web.glb) (1300 KB) | 44,915 |
@@ -110,7 +111,7 @@ Pictured at the top. Real missions, made from NASA's own public 3D files. We red
 | Orion (Artemis) | [orion.glb](models/deep-space/orion.glb) (5068 KB) | [orion.web.glb](models/deep-space/orion.web.glb) (1335 KB) | 54,224 |
 | OSIRIS-APEX (formerly OSIRIS-REx) | [osiris-apex.glb](models/deep-space/osiris-apex.glb) (7677 KB) | [osiris-apex.web.glb](models/deep-space/osiris-apex.web.glb) (2008 KB) | 176,537 |
 | Parker Solar Probe | [parker.glb](models/deep-space/parker.glb) (2053 KB) | [parker.web.glb](models/deep-space/parker.web.glb) (710 KB) | 39,257 |
-| Perseverance | [perseverance.glb](models/deep-space/perseverance.glb) (9503 KB) | [perseverance.web.glb](models/deep-space/perseverance.web.glb) (3083 KB) | 156,794 |
+| Perseverance | [perseverance.glb](models/deep-space/perseverance.glb) (9205 KB) | [perseverance.web.glb](models/deep-space/perseverance.web.glb) (1813 KB) | 156,168 |
 | Roman Space Telescope | [roman.glb](models/deep-space/roman.glb) (2296 KB) | [roman.web.glb](models/deep-space/roman.web.glb) (667 KB) | 37,680 |
 | SOHO | [soho.glb](models/deep-space/soho.glb) (1858 KB) | [soho.web.glb](models/deep-space/soho.web.glb) (483 KB) | 26,547 |
 | STEREO | [stereo.glb](models/deep-space/stereo.glb) (2231 KB) | [stereo.web.glb](models/deep-space/stereo.web.glb) (580 KB) | 41,169 |
